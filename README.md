@@ -1,143 +1,127 @@
-<!--
-**VatsalJagani/VatsalJagani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Vatsal <img src="https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/wave.gif" width="30px">
 
-Here are some ideas to get you started:
+**Product Manager | Cyber Security Enthusiast | SplunkTrust Member | Splunk Certified Architect & Consultant**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building Splunk & Cyber Security solutions, open-source tools, and empowering the security community.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vatsal-jagani-576aa9131/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/JaganiVatsal)
+[![Splunk Community](https://img.shields.io/badge/Splunk_Community-000000?style=for-the-badge&logo=splunk&logoColor=white)](https://community.splunk.com/t5/user/viewprofilepage/user-id/93915)
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/vatsal-jagani)
 
-<h1> Hello there <img src = "https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/wave.gif" width='50px;'></h1>
+---
 
-<div size='20px'> Hi! My name is Vatsal. Thank You for taking the time to view my GitHub Profile :smile:</div>
+## About Me
 
+I'm a Product Manager at [CrossRealms International](https://crossrealms.com/), where I partner with customers to architect Splunk deployments and build Cyber Security products that protect organizations at scale. As one of the select few **SplunkTrust** members worldwide — the highest recognition in the Splunk community — I'm deeply invested in giving back through Splunk Answers, open-source projects, and community mentorship.
 
-<h2> About Me</h2>
+I also build and maintain open-source tools for the Splunk and GitHub Actions ecosystem — from CI/CD pipelines for Splunk app development to Python testing utilities — because I believe great tooling should be accessible to everyone.
 
-<img align='right' width='500' height='320' src="https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/coder.gif">
+When I'm not shipping products or writing SPL, you'll find me exploring astrophysics concepts, solving math puzzles, or nerding out about how the brain works.
 
-- 🔭 I’m currently working at <a target='_blank' href='https://crossrealms.com/'>CrossRealms International</a> as a Software Developer and Splunk Engineer.
+---
 
-- 💬 Talk to me about Splunk, Cyber Security, Python, JavaScript, and Open Source.
+## Skills
 
-- 👯 I would love to collaborate on Open Source Cyber Security Python or JavaScript project.
+**Splunk & Observability**
 
-- I love Science (includes everything Physics, Chemistry, Biology), Technology and Maths. Connect with me with a new astrophysics concept, a new math puzzle, or Neurons and Brain and I would love to discuss that with you.
+![Splunk Enterprise](https://img.shields.io/badge/Splunk_Enterprise-65A637?style=flat-square&logo=splunk&logoColor=white)
+![Splunk Cloud](https://img.shields.io/badge/Splunk_Cloud-65A637?style=flat-square&logo=splunk&logoColor=white)
+![Splunk Enterprise Security](https://img.shields.io/badge/Splunk_ES-65A637?style=flat-square&logo=splunk&logoColor=white)
+![Splunk SOAR](https://img.shields.io/badge/Splunk_SOAR-65A637?style=flat-square&logo=splunk&logoColor=white)
+![SPL](https://img.shields.io/badge/SPL-65A637?style=flat-square&logo=splunk&logoColor=white)
+![Splunk App Dev](https://img.shields.io/badge/Splunk_App_Dev-65A637?style=flat-square&logo=splunk&logoColor=white)
+![Cribl](https://img.shields.io/badge/Cribl-0078D4?style=flat-square&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
+**Programming & Frameworks**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-<h2> Skills <img width='32px' src="https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/skills.gif"> </h2>
+**DevOps & CI/CD**
 
-<a target='_blank' href='https://www.python.org/'><img alt='Python Programming Language' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/python.svg'></a>
-&nbsp;&nbsp;&nbsp;
-<a target='_blank' href='https://fastapi.tiangolo.com/'><img alt='Fast API' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/fastapi.png'></a>
-&nbsp;&nbsp;&nbsp;
-<a target='_blank' href='https://flask.palletsprojects.com/en/2.0.x/'><img alt='Flask Framework' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/flask.svg'></a>
-&nbsp;&nbsp;&nbsp;
-<img alt='APIs and Postman' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/postman.svg'>
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
+**Databases**
 
-<p style='margin-top:20px;'></p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-<a target='_blank' href='https://www.splunk.com/'><img alt='Splunk' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/splunk5.png'></a>
-&nbsp;&nbsp;&nbsp;
-<img alt='App & Add-on Development' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/splunk1.jpg'>
-&nbsp;&nbsp;&nbsp;
-<img alt='Splunk Admin and Architecture' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/splunk4.png'>
+**Other**
 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Regex](https://img.shields.io/badge/Regex-990000?style=flat-square&logoColor=white)
 
-<p style='margin-top:20px;'></p>
+---
 
-<a target='_blank' href='https://www.javascript.com/'><img alt='Javascript' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/javascript.svg'></a>
-&nbsp;&nbsp;&nbsp;
-<img alt='HTML' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/html.svg'>
-&nbsp;&nbsp;&nbsp;
-<img alt='CSS' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/css.svg'>
-&nbsp;&nbsp;&nbsp;
-<a target='_blank' href='https://jquery.com/'><img alt='JQuery' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/jquery.png'></a>
-&nbsp;&nbsp;&nbsp;
-<a target='_blank' href='https://getbootstrap.com/'><img alt='Bootstrap' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/bootstrap.svg'></a>
-&nbsp;&nbsp;&nbsp;
-<a target='_blank' href='https://www.chartjs.org/'><img alt='Chart.js' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/chartjs.svg'></a>
+## Certifications
 
+### Splunk
 
-<p style='margin-top:20px;'></p>
+🏅 **Splunk Enterprise Certified Architect**<br>
+🏅 **Splunk Core Certified Consultant**<br>
+🏅 **Splunk Certified Developer**<br>
+🏅 **Splunk Cloud Certified Admin**<br>
+🏅 **Splunk Enterprise Certified Admin**<br>
+🏅 **Splunk Core Certified Advanced Power User**
 
-<a target='_blank' href='https://regex101.com/'><img alt='Regular Expression' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/regex.png'></a>
-&nbsp;&nbsp;&nbsp;
-<img alt='Linux' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/linux.svg'>
-&nbsp;&nbsp;&nbsp;
-<img alt='Bash/Shell Scripting' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/bash.svg'>
-&nbsp;&nbsp;&nbsp;
-<img alt='Git and Version Control and Collaboration tools' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/git.svg'>
+🔗 [Verify on Credly](https://www.credly.com/users/vatsal-jagani)
 
+<details>
+<summary>View all Splunk certifications & accreditations</summary>
 
-<p style='margin-top:20px;'></p>
+- Splunk Core Certified Power User
+- Splunk Accredited Sales Engineer I & II
+- Splunk Accredited Cloud and Enterprise Developer
+- Architecting Splunk Enterprise Deployments
+- Splunk Enterprise Cluster Administration
+- Splunk Enterprise Deployment Practical Lab
+- Transitioning to Splunk Cloud
+- Troubleshooting Splunk Enterprise
 
-<a target='blank' href='https://regex101.com/'><img alt='Postgres' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/postgresql.svg'></a>
-&nbsp;&nbsp;&nbsp;
-<img alt='SQLite' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/sqlite.svg'>
-&nbsp;&nbsp;&nbsp;
-<img alt='MongoDB' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/mongodb.png'>
-&nbsp;&nbsp;&nbsp;
-<img alt='MySQL' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/mysql.png'>
+</details>
 
+### Cribl
 
+🏅 **Cribl Certified Admin - Stream**<br>
+🏅 **Cribl Certified User**
 
-<h2> Connect with me <img src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/handshake.gif' width="100px"> </h2>
+### Cloudflare
 
-<a target='_blank' href='https://www.linkedin.com/in/vatsal-jagani-576aa9131/'><img alt='LinkedIn' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/linked-in.svg'></a>
-&nbsp;&nbsp;&nbsp;
-<a target='_blank' href='https://twitter.com/JaganiVatsal'><img alt='Twitter' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/twitter.svg'></a>
-&nbsp;&nbsp;&nbsp;
-<a target='_blank' href='https://www.instagram.com/vatsal_jagani/'><img alt='Instagram' width='32px' src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/instagram.svg'></a>
+🏅 **Cloudflare Accredited Configuration Engineer (ACE)**<br>
+🏅 **Cloudflare Accredited Sales Engineer (ASE)**
 
+---
 
+## Open Source Projects
 
-<h2> Projects <img src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/projects.png' width='32px'></h2>
+### Splunk & Cyber Security
 
-<h3> Splunk / Cyber Security <img src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/cyber_security.jpg' width='32px'></h3>
-<span>Are you experienced? Are you interested in Splunk? Are you interested in Cyber Security?</span>
+- **[Splunk App Action](https://github.com/VatsalJagani/splunk-app-action)** — GitHub Action for Splunk app CI/CD pipeline
+- **[Auto Update MaxMind Database](https://github.com/CrossRealms/Splunk-App-Auto-Update-MaxMind-Database)** — Automatically update IP geolocation data on Splunk
+- **[Cyences (Cyber Defences) App](https://github.com/CrossRealms/Splunk-Cyences-App-for-Splunk)** — A blue team security tool for Splunk
+- **[SOAR Connector Guide](https://github.com/VatsalJagani/Splunk-SOAR-Connector-Guide)** — Guide for building Splunk SOAR connectors
+- **[Lansweeper Integration for Splunk](https://github.com/CrossRealms/Splunk-Integration-for-Lansweeper)**
+- **[Bubble Chart on Time](https://github.com/VatsalJagani/Splunk-BubbleChart-Splunk-App)** — Custom Splunk visualization
 
-- <a target='_blank' href='https://github.com/VatsalJagani/Splunk-Cyences-App-for-Splunk'>Cyences (Cyber Defences) App</a> - A blue team security tool.
-- <a target='_blank' href='https://github.com/VatsalJagani/Splunk-3CX-App'>3CX App for Splunk</a>
-- <a target='_blank' href='https://github.com/VatsalJagani/Splunk-App-Auto-Update-MaxMind-Database'>Splunk App for Auto Update MaxMind Database</a> - App that lets you update MaxMind database (IP location) automatically on Splunk instances.
-- <a target='_blank' href='https://github.com/VatsalJagani/Splunk-Integration-for-Lansweeper'>Lansweeper App and Add-on for Splunk</a>
-- <a target='_blank' href='https://github.com/VatsalJagani/splunk-windows-custom-powershell-scripts'>Powershell script to collect Windows Firewall and Defender ATP status</a>
-- <a target='_blank' href='https://github.com/VatsalJagani/Splunk-BubbleChart-Splunk-App'>Bubble Chart on Time</a> - Custom visualization for Splunk to display bubble chart with time on X-axis.
+### Developer Tools
 
+- **[GitHub Action Toolkit Python](https://github.com/VatsalJagani/github-action-toolkit-python)** — Python toolkit for building GitHub Actions
+- **[pytest-cov-action](https://github.com/VatsalJagani/pytest-cov-action)** — GitHub Action for Python test coverage reporting
 
-<h3> College / Fun Projects <img src='https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/game.png' width='32px'></h3>
-<span>Are you learning programming? Are you college student?</span>
+---
 
-- <a target='_blank' href='https://github.com/VatsalJagani/Game-Battleship'>Battleship Game</a> - Battleship game built with Python. Game includes server and client both. The communication happens with socket only (Cannot use high-level library). Used Tkinter for GUI.
-- <a target='_blank' href='https://github.com/VatsalJagani/Game-2048'>Game 2048</a>
-- <a target='_blank' href='https://github.com/VatsalJagani/Game-4-Digit-Finder'>Game 4-Digit Finder</a>
-
-- <a target='_blank' href='https://github.com/VatsalJagani/Faculty-Portal'>Faculty Portal</a> - Faculty portal web application built with Java. It uses Hybernate with MySQL database and Java Servlets in the backend. Used Java Servlet, HTML, CSS, Javascript and Bootstrap in the frontend.
-- <a target='_blank' href='https://github.com/VatsalJagani/Project-Allocation-System'>Project allocation system</a> - Student project allocation system built with PHP. It has different portal for faculty and student.
-- <a target='_blank' href='https://github.com/VatsalJagani/Hospital-Management-System-Web-Api-Service'>Hospital Management System</a> - Hospital Management System built in ASP.NET REST Apis. Client is built with Java and HTML.
-- <a target='_blank' href='https://github.com/VatsalJagani/linked-list'>Linked List</a> - Linked List examples built in C.
-
-<p>My Resume has more project than this. Connect with me and I would love to discuss those.</p>
-
-
-
-<p style='margin-top:30px;'></p>
-<br/>
-
-![Metrics](https://github-readme-stats.vercel.app/api?username=VatsalJagani&count_private=true&show_icons=true&theme=radical)
-
-
-<!--
-Notes:
-- _blank is not working
-- style element will not work in ReadMe files
--->
+![GitHub Streak](https://streak-stats.demolab.com/?user=VatsalJagani&theme=radical)
