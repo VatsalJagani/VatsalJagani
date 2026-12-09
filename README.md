@@ -1,87 +1,91 @@
-# Hey, I'm Vatsal <img src="https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/wave.gif" width="30px">
+# Hi, I'm Vatsal <img src="https://raw.githubusercontent.com/VatsalJagani/VatsalJagani/develop/resources/wave.gif" width="30px" alt="">
 
-**Product Manager | Cyber Security Enthusiast | SplunkTrust Member | Splunk Certified Architect & Consultant**
+**Managing Partner & Product Manager at [CrossRealms International](https://crossrealms.com/)**<br>
+SplunkTrust Member · Splunk Certified Architect & Consultant
 
-Building Splunk & Cyber Security solutions, open-source tools, and empowering the security community.
+I build cyber security products, and these days the AI agents that take the busywork out of a SOC.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vatsal-jagani-576aa9131/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/vatsal-jagani-576aa9131/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/JaganiVatsal)
 [![Splunk Community](https://img.shields.io/badge/Splunk_Community-000000?style=for-the-badge&logo=splunk&logoColor=white)](https://community.splunk.com/t5/user/viewprofilepage/user-id/93915)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/vatsal-jagani)
 
 ---
 
-## About Me
+## What I work on
 
-I'm a Product Manager at [CrossRealms International](https://crossrealms.com/), where I partner with customers to architect Splunk deployments and build Cyber Security products that protect organizations at scale. As one of the select few **SplunkTrust** members worldwide — the highest recognition in the Splunk community — I'm deeply invested in giving back through Splunk Answers, open-source projects, and community mentorship.
-
-I also build and maintain open-source tools for the Splunk and GitHub Actions ecosystem — from CI/CD pipelines for Splunk app development to Python testing utilities — because I believe great tooling should be accessible to everyone.
-
-When I'm not shipping products or writing SPL, you'll find me exploring astrophysics concepts, solving math puzzles, or nerding out about how the brain works.
+- 🤖 **Agentic AI for security:** multi-agent alert triage, RAG assistants, and MCP servers that give AI assistants safe access to security tools.
+- 🛡️ **Security products:** SIEM health monitoring, threat intel and IP reputation, attack surface and compliance tooling.
+- 📊 **Splunk:** architecture, app development, and Ansible automation across many customer environments.
+- 🧰 **Open source:** GitHub Actions and Python tooling for Splunk and app developers.
 
 ---
 
-## Skills
+## Tech
 
-**Splunk & Observability**
+**AI & Agents**<br>
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-6E40C9?style=flat-square)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-4B5563?style=flat-square)
+![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square&logo=vllm&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
 
+**Security & Data**<br>
 ![Splunk Enterprise](https://img.shields.io/badge/Splunk_Enterprise-65A637?style=flat-square&logo=splunk&logoColor=white)
 ![Splunk Cloud](https://img.shields.io/badge/Splunk_Cloud-65A637?style=flat-square&logo=splunk&logoColor=white)
-![Splunk Enterprise Security](https://img.shields.io/badge/Splunk_ES-65A637?style=flat-square&logo=splunk&logoColor=white)
+![Splunk ES](https://img.shields.io/badge/Splunk_ES-65A637?style=flat-square&logo=splunk&logoColor=white)
 ![Splunk SOAR](https://img.shields.io/badge/Splunk_SOAR-65A637?style=flat-square&logo=splunk&logoColor=white)
-![SPL](https://img.shields.io/badge/SPL-65A637?style=flat-square&logo=splunk&logoColor=white)
-![Splunk App Dev](https://img.shields.io/badge/Splunk_App_Dev-65A637?style=flat-square&logo=splunk&logoColor=white)
-![Cribl](https://img.shields.io/badge/Cribl-0078D4?style=flat-square&logoColor=white)
+![Cribl](https://img.shields.io/badge/Cribl-0078D4?style=flat-square)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-**Programming & Frameworks**
-
+**Languages & Frameworks**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SPL](https://img.shields.io/badge/SPL-65A637?style=flat-square&logo=splunk&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-**DevOps & CI/CD**
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+**Platform**<br>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-**Databases**
-
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**Other**
-
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Regex](https://img.shields.io/badge/Regex-990000?style=flat-square&logoColor=white)
+
+---
+
+## Open source
+
+| Project | What it does |
+|---|---|
+| [Splunk App Action](https://github.com/VatsalJagani/splunk-app-action) | Build Splunk apps and run AppInspect in GitHub Actions |
+| [GitHub Action Toolkit (Python)](https://github.com/VatsalJagani/github-action-toolkit-python) | Write GitHub Actions in Python, on PyPI |
+| [pytest-cov-action](https://github.com/VatsalJagani/pytest-cov-action) | Test results and coverage on every PR |
+| [Ansible Action](https://github.com/VatsalJagani/ansible-action) | Install Ansible and run playbooks from a workflow |
+| [Cyences App](https://splunkbase.splunk.com/app/5351) | Blue team security app for Splunk |
+| [Green Alerts](https://splunkbase.splunk.com/app/7016) | Know when a Splunk alert recovers, not only when it fires |
+| [Auto Update MaxMind Database](https://github.com/CrossRealms/Splunk-App-Auto-Update-MaxMind-Database) | Keeps Splunk's IP geolocation data fresh |
+| [Lansweeper for Splunk](https://github.com/CrossRealms/Splunk-Integration-for-Lansweeper) | Brings Lansweeper asset data into Splunk |
+| [SOAR Connector Guide](https://github.com/VatsalJagani/Splunk-SOAR-Connector-Guide) | Package and publish Splunk SOAR connectors |
+| [Bubble Chart on Time](https://github.com/VatsalJagani/Splunk-App-BubbleChart) | Splunk bubble chart with time on the X axis |
 
 ---
 
 ## Certifications
 
-### Splunk
-
-🏅 **Splunk Enterprise Certified Architect**<br>
-🏅 **Splunk Core Certified Consultant**<br>
-🏅 **Splunk Certified Developer**<br>
-🏅 **Splunk Cloud Certified Admin**<br>
-🏅 **Splunk Enterprise Certified Admin**<br>
-🏅 **Splunk Core Certified Advanced Power User**
-
-🔗 [Verify on Credly](https://www.credly.com/users/vatsal-jagani)
+🏅 **Splunk:** Enterprise Certified Architect · Core Certified Consultant · Certified Developer · Cloud Certified Admin · Enterprise Certified Admin · Core Certified Advanced Power User<br>
+🏅 **Cribl:** Certified Admin (Stream) · Certified User<br>
+🏅 **Cloudflare:** Accredited Configuration Engineer · Accredited Sales Engineer
 
 <details>
-<summary>View all Splunk certifications & accreditations</summary>
+<summary>More Splunk accreditations</summary>
 
 - Splunk Core Certified Power User
 - Splunk Accredited Sales Engineer I & II
@@ -94,34 +98,10 @@ When I'm not shipping products or writing SPL, you'll find me exploring astrophy
 
 </details>
 
-### Cribl
-
-🏅 **Cribl Certified Admin - Stream**<br>
-🏅 **Cribl Certified User**
-
-### Cloudflare
-
-🏅 **Cloudflare Accredited Configuration Engineer (ACE)**<br>
-🏅 **Cloudflare Accredited Sales Engineer (ASE)**
+[Verify on Credly →](https://www.credly.com/users/vatsal-jagani)
 
 ---
 
-## Open Source Projects
-
-### Splunk & Cyber Security
-
-- **[Splunk App Action](https://github.com/VatsalJagani/splunk-app-action)** — GitHub Action for Splunk app CI/CD pipeline
-- **[Auto Update MaxMind Database](https://github.com/CrossRealms/Splunk-App-Auto-Update-MaxMind-Database)** — Automatically update IP geolocation data on Splunk
-- **[Cyences (Cyber Defences) App](https://github.com/CrossRealms/Splunk-Cyences-App-for-Splunk)** — A blue team security tool for Splunk
-- **[SOAR Connector Guide](https://github.com/VatsalJagani/Splunk-SOAR-Connector-Guide)** — Guide for building Splunk SOAR connectors
-- **[Lansweeper Integration for Splunk](https://github.com/CrossRealms/Splunk-Integration-for-Lansweeper)**
-- **[Bubble Chart on Time](https://github.com/VatsalJagani/Splunk-BubbleChart-Splunk-App)** — Custom Splunk visualization
-
-### Developer Tools
-
-- **[GitHub Action Toolkit Python](https://github.com/VatsalJagani/github-action-toolkit-python)** — Python toolkit for building GitHub Actions
-- **[pytest-cov-action](https://github.com/VatsalJagani/pytest-cov-action)** — GitHub Action for Python test coverage reporting
-
----
+Outside work: astrophysics, math puzzles, and how the brain works.
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=VatsalJagani&theme=radical)
